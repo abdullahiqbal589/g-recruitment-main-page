@@ -1,73 +1,462 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gourmet</title>
+    <link rel="stylesheet" href="/assets/css/mouse-follower.min.css" />
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="/assets/css/swiper-bundle.min.css" />
 
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gourmet</title>
-  <link rel="stylesheet" href="/assets/css/mouse-follower.min.css">
-  <!-- Swiper CSS -->
-  <link rel="stylesheet" href="/assets/css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/media-queries.css" />
+  </head>
 
-  <link rel="stylesheet" href="/assets/css/style.css">
-  <link rel="stylesheet" href="/assets/css/media-queries.css">
-</head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-content">
+        <div class="logo">Gourmet</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#people">People</a></li>
+          <li><a href="#careers">Careers</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <a href="#" class="join-btn">Join Us</a>
+      </div>
+    </nav>
 
-<body>
-   <!-- Navigation -->
-   <nav class="navbar">
-    <div class="nav-content">
-      <div class="logo">Gourmet</div>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#people">People</a></li>
-        <li><a href="#careers">Careers</a></li>
-        <li><a href="#contact">Contact Us</a></li>
-      </ul>
-      <a href="#" class="join-btn">Join Us</a>
-    </div>
-  </nav>
-
-
-  <!-- Stacked Images Section -->
-  <section class="stacked-section">
-    
-    <div class="sticky-container">
-      <h1>Life at Gourmet</h1>
-      <div class="images-stack">
-        <div class="stack-image" data-index="1">
-          <div class="image-content">Card 1</div>
-        </div>
-        <div class="stack-image" data-index="2">
-          <div class="image-content">Card 2</div>
-        </div>
-        <div class="stack-image" data-index="3">
-          <div class="image-content">Card 3</div>
-        </div>
-        <div class="stack-image" data-index="4">
-          <div class="image-content">Card 4</div>
+    <!-- Stacked Images Section -->
+    <section class="stacked-section">
+      <div class="sticky-container">
+        <h1>Life at Gourmet</h1>
+        <div class="images-stack">
+          <div class="stack-image" data-index="1">
+            <div class="image-content">
+              <img src="./assets/imgs/gallery/IMG-20250910-WA0015.jpg" alt="" srcset="">
+            </div>
+          </div>
+          <div class="stack-image" data-index="2">
+            <div class="image-content">
+              <img src="./assets/imgs/gallery/IMG-20250910-WA0018.jpg" alt="" srcset="">
+            </div>
+          </div>
+          <div class="stack-image" data-index="3">
+            <div class="image-content">
+              <img src="./assets/imgs/gallery/IMG-20250910-WA0014.jpg" alt="" srcset="">
+            </div>
+          </div>
+          <div class="stack-image" data-index="4">
+            <div class="image-content">
+              <img src="./assets/imgs/gallery/IMG-20250910-WA0028.jpg" alt="" srcset="">
+            </div>
+          </div>
         </div>
       </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="weBelieveSection">
+      <h2 class="framer-text">In People, We Believe!</h2>
+      <div class="d-flex">
+        <div class="flexItem">
+          <div class="bubble">
+            <img src="./assets/imgs/faces/khizer-sir.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/asad-bhai.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/muneeb.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/saneela.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/waseem.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/sherry-sir.jpg" alt="" srcset="" />
+          </div>
+        </div>
+        <div class="flexItem">
+          <div class="bubble">
+            <img src="./assets/imgs/faces/khizer-sir.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/asad-bhai.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/muneeb.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/saneela.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/waseem.jpg" alt="" srcset="" />
+          </div>
+          <div class="bubble">
+            <img src="./assets/imgs/faces/sherry-sir.jpg" alt="" srcset="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="blendedImgSection">
+      <img src="./assets/imgs/hero-2.jpg" alt="" />
+      <div class="blended"></div>
+    </section>
+    <section class="leaderShipSection">
+      <div class="container">
+        <h1>Leadership Principles</h1>
+        <p class="pera">
+          Our Leadership Principles embody our company's core values, upheld at
+          every level. They are essential traits for all Vyro team members to
+          pursue, and alignment with these principles is imperative.
+        </p>
+        <div class="values-section">
+          <div class="values-grid">
+            <div class="value-item">
+              <div class="value-header">
+                <div class="value-icon icon-lightning"></div>
+                <h3 class="value-title">Move Fast</h3>
+              </div>
+              <p class="value-description">
+                At Vyro, we're always on our toes, moving quickly in everything
+                we do. This agility is key to our future success.
+              </p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-header">
+                <div class="value-icon icon-target"></div>
+                <h3 class="value-title">Detail Oriented</h3>
+              </div>
+              <p class="value-description">
+                Knowing every aspect helps align with our project's vision and
+                ensures attention to detail in execution.
+              </p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-header">
+                <div class="value-icon icon-users"></div>
+                <h3 class="value-title">Customer Focused</h3>
+              </div>
+              <p class="value-description">
+                Every moment of development, whether in product management,
+                coding, or design, must be customer-centric.
+              </p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-header">
+                <div class="value-icon icon-focus"></div>
+                <h3 class="value-title">Laser Focus</h3>
+              </div>
+              <p class="value-description">
+                We need people with an intense focus. Team members should be
+                deeply involved in their responsibilities, fully aware of what
+                they entail.
+              </p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-header">
+                <div class="value-icon icon-users"></div>
+                <h3 class="value-title">Take Ownership</h3>
+              </div>
+              <p class="value-description">
+                At Vyro, we're always on our toes, moving quickly in everything
+                we do. This agility is key to our future success.
+              </p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-header">
+                <div class="value-icon icon-snowflake"></div>
+                <h3 class="value-title">Push for Perfection</h3>
+              </div>
+              <p class="value-description">
+                We need people with an intense focus. Team members should be
+                deeply involved in their responsibilities, fully aware of what
+                they entail.
+              </p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-header">
+                <div class="value-icon icon-star"></div>
+                <h3 class="value-title">Be Exceptional</h3>
+              </div>
+              <p class="value-description">
+                We're committed to working with the best. A players attract and
+                hire A players, and that's who we are.
+              </p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-header">
+                <div class="value-icon icon-focus"></div>
+                <h3 class="value-title">Great Products</h3>
+              </div>
+              <p class="value-description">
+                Knowing every aspect helps align with our project's vision and
+                ensures attention to detail in execution.
+              </p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-header">
+                <div class="value-icon icon-chart"></div>
+                <h3 class="value-title">Deliver Results</h3>
+              </div>
+              <p class="value-description">
+                For us, results are paramount. Our leaders are expected to
+                deliver above all else.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="centeringEfforts">
+      <img src="./assets/imgs/stars-persons.webp" alt="" srcset="" />
+      <div class="centeringBlend">
+        <p>Centering efforts on forging unforgettable experiences.</p>
+      </div>
+    </section>
+    <section class="gallerySection">
+      <div class="imagesContainer">
+        <div class="imagesCol">
+          <div class="imageBox" style="transform: rotate(10deg)">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0018.jpg" alt="" />
+          </div>
+          <div class="imageBox" style="transform: rotate(-3deg)">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0019.jpg" alt="" />
+          </div>
+          <div class="imageBox" style="transform: rotate(2deg)">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0020.jpg" alt="" />
+          </div>
+          <div class="imageBox">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0029.jpg" alt="" />
+          </div>
+        </div>
+        <div class="imagesCol">
+          <div class="imageBox">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0013.jpg" alt="" />
+          </div>
+          <div class="imageBox" style="transform: rotate(7deg)">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0014.jpg" alt="" />
+          </div>
+          <div class="imageBox">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0016.jpg" alt="" />
+          </div>
+
+          <div class="imageBox" style="transform: rotate(-7deg)">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0029.jpg" alt="" />
+          </div>
+          <div class="imageBox">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0017.jpg" alt="" />
+          </div>
+        </div>
+        <div class="imagesCol">
+          <div class="imageBox" style="transform: rotate(7deg)">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0013.jpg" alt="" />
+          </div>
+          <div class="imageBox">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0014.jpg" alt="" />
+          </div>
+          <div class="imageBox">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0015.jpg" alt="" />
+          </div>
+          <div class="imageBox">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0020.jpg" alt="" />
+          </div>
+          <div class="imageBox" style="transform: rotate(-5deg)">
+            <img src="./assets/imgs/gallery/IMG-20250910-WA0017.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="centeringEfforts wholeEmployees">
+      <img src="./assets/imgs/stars-persons.webp" alt="" srcset="" />
+      <p>Gicoh</p>
+      <div class="centeringBlend"></div>
+    </section>
+    <div class="employeesDes">
+      <p style="margin-bottom: 20px">
+        The inaugural VYRO IO Conference brought together teams from our
+        Islamabad and Lahore offices to celebrate our journey and milestones.
+        The event seamlessly blended insightful panel discussions on Vyro’s past
+        achievements with engaging activities.
+      </p>
+      <p>
+        As we explored Vyro’s #Vision2024, participants gained valuable insights
+        into the company’s strategic direction and future innovations. VYRO IO
+        was a testament to our resilience, a celebration of diversity, and a
+        step into the exciting chapters ahead. Here’s to the continued success
+        and global impact of VYRO!
+      </p>
     </div>
-  </section>
+    <section class="slider-container-main">
+      <div class="slider-container">
+        <div class="slider-track">
+          <!-- First set of logos -->
+          <div class="logo">TechCorp</div>
+          <div class="logo">InnovateLab</div>
+          <div class="logo">DesignStudio</div>
+          <div class="logo">CloudSync</div>
+          <div class="logo">DataFlow</div>
+          <div class="logo">WebForge</div>
+          <div class="logo">CodeCraft</div>
+          <div class="logo">PixelPro</div>
+          <div class="logo">DevMaster</div>
+          <div class="logo">AppGenius</div>
 
-  <!-- Content Section -->
-  <section class="content-section">
-    <h2>Innovative Design</h2>
-    <p>Our stacked image animation creates an engaging user experience that guides visitors through your content in a visually compelling way. Each image smoothly transitions as users scroll, creating a sense of depth and progression.</p>
-  </section>
+          <!-- Duplicate set for seamless loop -->
+          <div class="logo">TechCorp</div>
+          <div class="logo">InnovateLab</div>
+          <div class="logo">DesignStudio</div>
+          <div class="logo">CloudSync</div>
+          <div class="logo">DataFlow</div>
+          <div class="logo">WebForge</div>
+          <div class="logo">CodeCraft</div>
+          <div class="logo">PixelPro</div>
+          <div class="logo">DevMaster</div>
+          <div class="logo">AppGenius</div>
+          <!-- Third set for extra seamless loop -->
+          <div class="logo">TechCorp</div>
+          <div class="logo">InnovateLab</div>
+        </div>
+      </div>
+    </section>
+    <section class="joinUsSection">
+      <img src="./assets/imgs/join-us-bg.avif" alt="" />
+      <div class="joinHandler">
+        <h1>Join Out Team</h1>
+        <h1>Join the Gicohnauts!</h1>
+        <div class="btnsMain">
+          <button class="joinUsBtn">
+            Join Us
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              focusable="false"
+              viewBox="0 0 24 24"
+              color="rgb(247, 247, 247)"
+            >
+              <path
+                d="M15 5l-1.41 1.41L18.17 11H2v2h16.17l-4.59 4.59L15 19l7-7-7-7z"
+              ></path>
+            </svg>
+          </button>
+          <button class="connectBtn">
+            Connect
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              focusable="false"
+              viewBox="0 0 24 24"
+              color="rgb(18, 19, 23)"
+            >
+              <path
+                d="M15 5l-1.41 1.41L18.17 11H2v2h16.17l-4.59 4.59L15 19l7-7-7-7z"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-container">
+          <div class="footer-brand">
+              <div class="logo">
+                  <div class="logo-icon"></div>
+                  <div class="logo-text">
+                      <span>Imagine.</span>
+                      <span>Create.</span>
+                      <span>Amaze.</span>
+                  </div>
+              </div>
+          </div>
 
-</body>
-<script src="/assets/js/gsap.min.js"></script>
-<script src="/assets/js/ScrollTrigger.min.js"></script>
-<script src="/assets/js/lenis.min.js"></script>
-<script src="/assets/js/mouse-follower.min.js"></script>
-<!-- Swiper JS -->
-<script src="/assets/js/swiper-bundle.min.js"></script>
-<script src="/assets/js/script.js"></script>
+          <div class="footer-section">
+              <h3>Company</h3>
+              <ul class="footer-nav">
+                  <li><a href="#home">Home</a></li>
+                  <li><a href="#about">About</a></li>
+                  <li><a href="#people">People</a></li>
+                  <li><a href="#products">Products</a></li>
+                  <li><a href="#careers">Careers</a></li>
+                  <li><a href="#contact">Contact Us</a></li>
+              </ul>
+          </div>
 
+          <div class="footer-section">
+              <h3>Reach us out</h3>
+              <div class="contact-info">
+                  <div class="contact-item">
+                      <div class="contact-label">For General Queries</div>
+                      <a href="mailto:people@vyro.ai" class="contact-value">people@vyro.ai</a>
+                  </div>
+                  <div class="contact-item">
+                      <div class="contact-label">For Job Related Queries</div>
+                      <a href="mailto:careers@vyro.ai" class="contact-value">careers@vyro.ai</a>
+                  </div>
+                  <div class="contact-item">
+                      <div class="contact-label">For Support</div>
+                      <a href="mailto:support@vyro.ai" class="contact-value">support@vyro.ai</a>
+                  </div>
+              </div>
+          </div>
 
+          <div class="footer-section">
+              <h3>Follow us on<br>Social Media</h3>
+              <div class="social-icons">
+                  <a href="#" class="social-icon" aria-label="LinkedIn">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                      </svg>
+                  </a>
+                  <a href="#" class="social-icon" aria-label="Twitter">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                      </svg>
+                  </a>
+                  <a href="#" class="social-icon" aria-label="Instagram">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                      </svg>
+                  </a>
+                  <a href="#" class="social-icon" aria-label="Discord">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M20.317 4.492c-1.53-.69-3.17-1.2-4.885-1.49a.075.075 0 0 0-.079.036c-.21.369-.444.85-.608 1.23a18.566 18.566 0 0 0-5.487 0 12.36 12.36 0 0 0-.617-1.23A.077.077 0 0 0 8.562 3c-1.714.29-3.354.8-4.885 1.491a.07.07 0 0 0-.032.027C.533 9.093-.32 13.555.099 17.961a.08.08 0 0 0 .031.055 20.03 20.03 0 0 0 5.993 2.98.078.078 0 0 0 .084-.026 13.83 13.83 0 0 0 1.226-1.963.074.074 0 0 0-.041-.104 13.201 13.201 0 0 1-1.872-.878.075.075 0 0 1-.008-.125c.126-.093.252-.19.372-.287a.075.075 0 0 1 .078-.01c3.927 1.764 8.18 1.764 12.061 0a.075.075 0 0 1 .079.009c.12.098.246.195.373.288a.075.075 0 0 1-.006.125c-.598.344-1.22.635-1.873.877a.075.075 0 0 0-.041.105c.36.687.772 1.341 1.225 1.962a.077.077 0 0 0 .084.028 19.963 19.963 0 0 0 6.002-2.981.076.076 0 0 0 .032-.054c.5-5.094-.838-9.52-3.549-13.442a.06.06 0 0 0-.031-.028zM8.02 15.278c-1.182 0-2.157-1.069-2.157-2.38 0-1.312.956-2.38 2.157-2.38 1.21 0 2.176 1.077 2.157 2.38 0 1.312-.956 2.38-2.157 2.38zm7.975 0c-1.183 0-2.157-1.069-2.157-2.38 0-1.312.955-2.38 2.157-2.38 1.21 0 2.176 1.077 2.157 2.38 0 1.312-.946 2.38-2.157 2.38z"/>
+                      </svg>
+                  </a>
+                  <a href="#" class="social-icon" aria-label="YouTube">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                      </svg>
+                  </a>
+              </div>
+          </div>
+      </div>
+<!-- 
+      <a href="#top" class="back-to-top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+          </svg>
+          <div class="back-to-top-text">Back To<br>Home</div>
+      </a> -->
+  </footer>
+  </body>
+  <script src="/assets/js/gsap.min.js"></script>
+  <script src="/assets/js/ScrollTrigger.min.js"></script>
+  <script src="/assets/js/lenis.min.js"></script>
+  <script src="/assets/js/mouse-follower.min.js"></script>
+  <!-- Swiper JS -->
+  <script src="/assets/js/swiper-bundle.min.js"></script>
+  <script src="/assets/js/script.js"></script>
 </html>

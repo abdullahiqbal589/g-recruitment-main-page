@@ -18,9 +18,9 @@ requestAnimationFrame(raf);
  gsap.registerPlugin(ScrollTrigger);
 
  // Hero animation
- gsap.timeline()
-   .to('.hero-content h1', { duration: 1, opacity: 1, y: 0, ease: 'power2.out' })
-   .to('.hero-content p', { duration: 0.8, opacity: 1, y: 0, ease: 'power2.out' }, '-=0.5');
+//  gsap.timeline()
+//    .to('.hero-content h1', { duration: 1, opacity: 1, y: 0, ease: 'power2.out' })
+//    .to('.hero-content p', { duration: 0.8, opacity: 1, y: 0, ease: 'power2.out' }, '-=0.5');
 
  // Stacked Images Animation
  const stackImages = gsap.utils.toArray('.stack-image');
@@ -54,6 +54,53 @@ requestAnimationFrame(raf);
   )
 
 })
+
+
+// Bubble Animation
+// Refactored bubble animation system - no code duplication
+function createBubbleAnimator(selector) {
+  const bubbles = document.querySelectorAll(selector);
+  let animatingBubbles = new Set();
+
+  function animateRandomBubble() {
+    // Filter out currently animating bubbles to avoid conflicts
+    const availableBubbles = Array.from(bubbles).filter(bubble => !animatingBubbles.has(bubble));
+    
+    if (availableBubbles.length === 0) {
+      // If all bubbles are animating, wait a bit and try again
+      setTimeout(animateRandomBubble, 500);
+      return;
+    }
+
+    const randomBubble = availableBubbles[Math.floor(Math.random() * availableBubbles.length)];
+    animatingBubbles.add(randomBubble);
+
+    gsap.to(randomBubble, {
+      scale: 1.3,
+      duration: 4,
+      ease: "power1.inOut",
+      yoyo: true,
+      repeat: 1,
+      onComplete: () => {
+        animatingBubbles.delete(randomBubble);
+      }
+    });
+
+    // Start next animation after a random delay (0.5 to 2 seconds)
+    const nextDelay = Math.random() * 1500 + 500;
+    setTimeout(animateRandomBubble, nextDelay);
+  }
+
+  return animateRandomBubble;
+}
+
+// Create animators for both sides
+const animateLeftBubbles = createBubbleAnimator(".flexItem:first-child .bubble");
+const animateRightBubbles = createBubbleAnimator(".flexItem:last-child .bubble");
+
+// Start both animation loops
+animateLeftBubbles();
+animateRightBubbles();
 
 // stackImages.forEach((image, index) => {
 //   // Set initial state for images entering from bottom
